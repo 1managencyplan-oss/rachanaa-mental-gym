@@ -205,6 +205,20 @@
 
 <hr class="divider"/>
 
+<!-- VIDEO SECTION -->
+<section style="padding:48px 20px 32px;">
+  <div style="max-width:720px;margin:0 auto;text-align:center;">
+    <p class="reveal" style="font-size:0.9rem;letter-spacing:0.08em;text-transform:uppercase;color:#ef4444;font-weight:600;margin-bottom:12px;">▶ Watch This First</p>
+    <h2 class="reveal" style="font-family:'Cormorant Garamond',serif;font-size:clamp(1.6rem,4vw,2.2rem);font-weight:700;margin-bottom:24px;line-height:1.3;">Rachanaa Explains Exactly Who This Is For</h2>
+    <div class="reveal" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;border:1px solid rgba(220,38,38,0.3);box-shadow:0 8px 40px rgba(0,0,0,0.6);">
+      <iframe src="https://www.youtube.com/embed/t85HRHYehNY?rel=0" title="Mental Gym India — Rachanaa Tulsyan" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute;top:0;left:0;width:100%;height:100%;border:none;border-radius:12px;"></iframe>
+    </div>
+    <p class="reveal" style="margin-top:20px;color:#aaa;font-size:0.9rem;">6 minutes · Watch before you register</p>
+  </div>
+</section>
+
+<hr class="divider"/>
+
 <!-- PAIN SECTION -->
 <section>
 <div class="pain-wrap">
@@ -603,7 +617,7 @@
         method: 'POST',
         mode: 'no-cors',
         headers: {'Content-Type': 'application/json'},
-        body: JSON.stringify({ name, phone, source: 'India Landing Page', timestamp: new Date().toISOString() })
+        body: JSON.stringify({ name, phone, source: 'India Landing Page', tab: 'Indian Leads', timestamp: new Date().toISOString() })
       });
     } catch(err) {}
 
