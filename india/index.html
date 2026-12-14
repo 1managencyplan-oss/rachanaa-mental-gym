@@ -596,7 +596,7 @@
     btn.textContent = 'Registering...';
     btn.disabled = true;
 
-    if (typeof fbq !== 'undefined') fbq('track', 'Lead');
+    if (typeof fbq !== 'undefined') { fbq('track', 'Lead'); fbq('track', 'CompleteRegistration'); }
 
     try {
       await fetch(APPS_SCRIPT_URL, {
