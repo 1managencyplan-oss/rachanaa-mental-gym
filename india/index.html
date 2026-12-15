@@ -834,6 +834,8 @@
         <input id="lead-name" class="field-input" type="text" placeholder="Your full name" required/>
         <label class="field-label">WhatsApp Number *</label>
         <input id="lead-phone" class="field-input" type="tel" placeholder="+91 98xxx xxxxx" required/>
+        <label class="field-label">Email Address *</label>
+        <input id="lead-email" class="field-input" type="email" placeholder="your@email.com" required/>
         <button type="submit" class="submit-btn">✅ Confirm My Free Spot →</button>
         <p style="font-size:11px;color:#333;text-align:center;margin-top:10px;">We'll send your Zoom link via WhatsApp</p>
       </form>
@@ -860,9 +862,10 @@
     e.preventDefault();
     var name=document.getElementById('lead-name').value.trim();
     var phone=document.getElementById('lead-phone').value.trim();
-    if(!name||!phone){alert('Please fill in all fields.');return;}
+    var email=document.getElementById('lead-email').value.trim();
+    if(!name||!phone||!email){alert('Please fill in all fields.');return;}
     if(typeof fbq!=='undefined'){fbq('track','Lead',{value:0,currency:'INR'});fbq('track','CompleteRegistration',{value:0,currency:'INR'});}
-    fetch(APPS_SCRIPT_URL+'?'+new URLSearchParams({name,phone,status:'Registered',tab:'Indian Leads',source:'India Landing Page'}).toString(),{method:'GET',mode:'no-cors',keepalive:true});
+    fetch(APPS_SCRIPT_URL+'?'+new URLSearchParams({name,phone,email,status:'Registered',tab:'Indian Leads',source:'India Landing Page'}).toString(),{method:'GET',mode:'no-cors',keepalive:true});
     document.getElementById('modal-form-view').style.display='none';
     document.getElementById('modal-success-view').style.display='block';
   }
